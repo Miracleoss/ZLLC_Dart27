@@ -1,0 +1,68 @@
+#include "Config/servo_config.h"
+
+/*
+ * Logical-to-physical PWM mapping, flight deflection limits, conversion,
+ * reversal, and trim require assembled-hardware bench calibration.
+ */
+const ServoConfig kServoConfigs[kSurfaceCount] = {
+    {
+        SurfaceId::Servo1RightUpper,
+        PwmChannelId::Unassigned,
+        333U,
+        2U,
+        false,
+        1500U,
+        0,
+        500U,
+        2500U,
+        0.0f,
+        0.0f,
+        0.0f,
+        false
+    },
+    {
+        SurfaceId::Servo2LeftUpper,
+        PwmChannelId::Unassigned,
+        333U,
+        2U,
+        false,
+        1500U,
+        0,
+        500U,
+        2500U,
+        0.0f,
+        0.0f,
+        0.0f,
+        false
+    },
+    {
+        SurfaceId::Servo3LeftLower,
+        PwmChannelId::Unassigned,
+        333U,
+        2U,
+        false,
+        1500U,
+        0,
+        500U,
+        2500U,
+        0.0f,
+        0.0f,
+        0.0f,
+        false
+    },
+    {
+        SurfaceId::Servo4RightLower,
+        PwmChannelId::Unassigned,
+        333U,
+        2U,
+        false,
+        1500U,
+        0,
+        500U,
+        2500U,
+        0.0f,
+        0.0f,
+        0.0f,
+        false
+    }
+};
