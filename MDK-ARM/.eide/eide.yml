@@ -45,6 +45,40 @@ virtualFolder:
                 - path: ../User/Config/servo_config.h
                 - path: ../User/Config/servo_config.cpp
               folders: []
+            - name: Driver
+              files:
+                - path: ../User/Driver/drv_gpio_pin.h
+                - path: ../User/Driver/drv_gpio_pin.cpp
+                - path: ../User/Driver/drv_spi_bus.h
+                - path: ../User/Driver/drv_spi_bus.cpp
+                - path: ../User/Driver/drv_pwm_channel.h
+                - path: ../User/Driver/drv_pwm_channel.cpp
+                - path: ../User/Driver/drv_timebase.h
+                - path: ../User/Driver/drv_timebase.cpp
+                - path: ../User/Driver/drv_uart_dma.h
+                - path: ../User/Driver/drv_uart_dma.cpp
+              folders: []
+            - name: Device
+              files:
+                - path: ../User/Device/dev_bmi088.h
+                - path: ../User/Device/dev_bmi088.cpp
+                - path: ../User/Device/dev_servo.h
+                - path: ../User/Device/dev_servo.cpp
+                - path: ../User/Device/dev_imu_heater.h
+                - path: ../User/Device/dev_imu_heater.cpp
+              folders: []
+            - name: Algorithm
+              files:
+                - path: ../User/Algorithm/alg_xtail_mixer.h
+                - path: ../User/Algorithm/alg_xtail_mixer.cpp
+                - path: ../User/Algorithm/alg_attitude_estimator.h
+                - path: ../User/Algorithm/alg_attitude_estimator.cpp
+              folders: []
+            - name: Application
+              files:
+                - path: ../User/Application/app_dart_system.h
+                - path: ../User/Application/app_dart_system.cpp
+              folders: []
             - name: Task
               files:
                 - path: ../User/Task/task_bridge.h
@@ -94,6 +128,10 @@ targets:
         - ../Core/Inc
         - ../User
         - ../User/Task
+        - ../User/Driver
+        - ../User/Device
+        - ../User/Algorithm
+        - ../User/Application
         - ../Drivers/STM32F4xx_HAL_Driver/Inc
         - ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
         - ../Drivers/CMSIS/Device/ST/STM32F4xx/Include

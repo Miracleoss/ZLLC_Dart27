@@ -5,6 +5,12 @@
 
 #include "Common/common_types.h"
 
+/**
+ * @brief 根据舵面标识获取其数组下标
+ * @param surface_id     舵面标识
+ * @param[out] surface_index 输出：对应的数组下标（失败时为 0）
+ * @return true 表示转换成功，false 表示 surface_id 非法
+ */
 inline bool TryGetSurfaceIndex(SurfaceId surface_id, uint32_t& surface_index)
 {
     switch (surface_id) {
@@ -26,6 +32,12 @@ inline bool TryGetSurfaceIndex(SurfaceId surface_id, uint32_t& surface_index)
     }
 }
 
+/**
+ * @brief 根据数组下标获取对应的舵面标识
+ * @param surface_index 数组下标（0~3）
+ * @param[out] surface_id 输出：对应的舵面标识（失败时为 Servo1RightUpper）
+ * @return true 表示转换成功，false 表示 surface_index 越界
+ */
 inline bool TryGetSurfaceId(uint32_t surface_index, SurfaceId& surface_id)
 {
     switch (surface_index) {
@@ -47,14 +59,18 @@ inline bool TryGetSurfaceId(uint32_t surface_index, SurfaceId& surface_id)
     }
 }
 
-/* Index order is Servo1 right upper, Servo2 left upper, Servo3 left lower,
- * and Servo4 right lower. Deflections are in radians. */
+/**
+ * @brief 舵面指令
+ *
+ * 数组下标顺序为：Servo1 右上、Servo2 左上、Servo3 左下、Servo4 右下。
+ * 偏转量单位为弧度。
+ */
 struct SurfaceCommand {
-    float surface_deflection_rad[kSurfaceCount];
+    float surface_deflection_rad[kSurfaceCount];  ///< 各舵面偏转量（rad）
 
-    uint32_t timestamp_ms;
+    uint32_t timestamp_ms;  ///< 时间戳（ms）
 
-    bool valid;
+    bool valid;             ///< 指令有效性标志
 
     SurfaceCommand()
         : timestamp_ms(0U),

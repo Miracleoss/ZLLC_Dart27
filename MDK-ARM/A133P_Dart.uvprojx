@@ -11,7 +11,7 @@
       <ToolsetNumber>0x4</ToolsetNumber>
       <ToolsetName>ARM-ADS</ToolsetName>
       <pArmCC>6220000::V6.22::ARMCLANG</pArmCC>
-      <pCCUsed>5060750::V5.06 update 6 (build 750)::.\ARMCC</pCCUsed>
+      <pCCUsed>6220000::V6.22::ARMCLANG</pCCUsed>
       <uAC6>1</uAC6>
       <TargetOption>
         <TargetCommonOption>
@@ -341,7 +341,7 @@
               <MiscControls></MiscControls>
               <Define>USE_HAL_DRIVER,STM32F405xx</Define>
               <Undefine></Undefine>
-              <IncludePath>../Core/Inc;../User;../User/Task;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include</IncludePath>
+              <IncludePath>../Core/Inc;../User;../User/Task;../User/Driver;../User/Device;../User/Algorithm;../User/Application;../Drivers/STM32F4xx_HAL_Driver/Inc;../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy;../Drivers/CMSIS/Device/ST/STM32F4xx/Include;../Drivers/CMSIS/Include</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -951,6 +951,136 @@
                   </Cads>
                 </FileArmAds>
               </FileOption>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Driver</GroupName>
+          <Files>
+            <File>
+              <FileName>drv_gpio_pin.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Driver/drv_gpio_pin.h</FilePath>
+            </File>
+            <File>
+              <FileName>drv_gpio_pin.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Driver/drv_gpio_pin.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>drv_spi_bus.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Driver/drv_spi_bus.h</FilePath>
+            </File>
+            <File>
+              <FileName>drv_spi_bus.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Driver/drv_spi_bus.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>drv_pwm_channel.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Driver/drv_pwm_channel.h</FilePath>
+            </File>
+            <File>
+              <FileName>drv_pwm_channel.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Driver/drv_pwm_channel.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>drv_timebase.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Driver/drv_timebase.h</FilePath>
+            </File>
+            <File>
+              <FileName>drv_timebase.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Driver/drv_timebase.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>drv_uart_dma.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Driver/drv_uart_dma.h</FilePath>
+            </File>
+            <File>
+              <FileName>drv_uart_dma.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Driver/drv_uart_dma.cpp</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Device</GroupName>
+          <Files>
+            <File>
+              <FileName>dev_bmi088.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Device/dev_bmi088.h</FilePath>
+            </File>
+            <File>
+              <FileName>dev_bmi088.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Device/dev_bmi088.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>dev_servo.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Device/dev_servo.h</FilePath>
+            </File>
+            <File>
+              <FileName>dev_servo.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Device/dev_servo.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>dev_imu_heater.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Device/dev_imu_heater.h</FilePath>
+            </File>
+            <File>
+              <FileName>dev_imu_heater.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Device/dev_imu_heater.cpp</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Algorithm</GroupName>
+          <Files>
+            <File>
+              <FileName>alg_xtail_mixer.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Algorithm/alg_xtail_mixer.h</FilePath>
+            </File>
+            <File>
+              <FileName>alg_xtail_mixer.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Algorithm/alg_xtail_mixer.cpp</FilePath>
+            </File>
+            <File>
+              <FileName>alg_attitude_estimator.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Algorithm/alg_attitude_estimator.h</FilePath>
+            </File>
+            <File>
+              <FileName>alg_attitude_estimator.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Algorithm/alg_attitude_estimator.cpp</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>Application/User/Application</GroupName>
+          <Files>
+            <File>
+              <FileName>app_dart_system.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>../User/Application/app_dart_system.h</FilePath>
+            </File>
+            <File>
+              <FileName>app_dart_system.cpp</FileName>
+              <FileType>8</FileType>
+              <FilePath>../User/Application/app_dart_system.cpp</FilePath>
             </File>
           </Files>
         </Group>

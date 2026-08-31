@@ -5,19 +5,24 @@
 
 #include "Common/common_types.h"
 
+/**
+ * @brief 系统状态
+ *
+ * 汇总飞控当前运行状态，供上位机查询与状态显示。
+ */
 struct SystemStatus {
-    FlightMode mode;
+    FlightMode mode;  ///< 当前飞行模式
 
-    bool imu_ready;
-    bool heater_ready;
-    bool host_alive;
-    bool servo_ready;
+    bool imu_ready;     ///< IMU 是否就绪
+    bool heater_ready;  ///< 加热器是否就绪
+    bool host_alive;    ///< 上位机连接是否存活
+    bool servo_ready;   ///< 舵机是否就绪
 
-    FaultFlags fault_flags;
-    ResultCode last_error;
+    FaultFlags fault_flags;  ///< 故障标志位（按位组合）
+    ResultCode last_error;   ///< 最近一次错误码
 
-    uint32_t uptime_ms;
-    uint32_t overrun_count;
+    uint32_t uptime_ms;      ///< 系统运行时间（ms）
+    uint32_t overrun_count;  ///< 任务超时（调度超时）计数
 
     SystemStatus()
         : mode(FlightMode::Init),
